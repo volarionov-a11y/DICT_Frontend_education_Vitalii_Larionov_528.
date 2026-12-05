@@ -40,7 +40,17 @@
     </a>
 
     <nav aria-label="Головна навігація">
-        <ul class="main-menu">
+
+        <div class="burger-menu">
+            <button class="menu-toggle button"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="main-menu">
+                Меню
+            </button>
+        </div>
+
+        <ul class="main-menu" id="main-menu">
             <li>
                 <a class="menu-link" href="#specialties">Спеціальності</a>
             </li>
@@ -57,6 +67,7 @@
                 <a class="menu-link" href="grid.html">Grid Layout</a>
             </li>
         </ul>
+
     </nav>
 
     <button class="search"
