@@ -1,19 +1,81 @@
 #news {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
 
   h2 {
+    margin-bottom: 30px;
+  }
+
+
+  .news-cards {
     width: 100%;
   }
 
-  article {
-    flex: 1 1 100%;
-    padding: 10px;
-    border-right: 1px solid $red;
 
-    &:last-of-type {
-      border-right: none;
+  .news-card {
+    margin: 0 10px;
+
+    padding: 20px;
+
+    border: 1px solid $grey;
+    border-radius: 20px;
+
+    min-height: 300px;
+
+    box-sizing: border-box;
+
+    h3 {
+      margin-top: 0;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+
+      margin-top: 15px;
+    }
+  }
+
+
+  .slick-prev,
+  .slick-next {
+    z-index: 10;
+  }
+
+
+  .slick-prev {
+    left: 5px;
+  }
+
+
+  .slick-next {
+    right: 5px;
+  }
+
+
+  .slick-prev::before,
+  .slick-next::before {
+    color: $red;
+  }
+
+
+  .slick-dots {
+    position: static;
+
+    margin-top: 20px;
+
+    li {
+      button {
+        &::before {
+          color: $white;
+        }
+      }
+
+      &.slick-active {
+        button {
+          &::before {
+            color: $red;
+          }
+        }
+      }
     }
   }
 }

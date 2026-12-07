@@ -4,7 +4,13 @@
 <head>
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width,
+                   user-scalable=no,
+                   initial-scale=1.0,
+                   maximum-scale=1.0,
+                   minimum-scale=1.0">
+
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
     <title>
@@ -12,6 +18,12 @@
     </title>
 
     <link rel="stylesheet" href="css/main.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
 </head>
 
 <body>
@@ -28,6 +40,7 @@
     </a>
 
     <nav aria-label="Головна навігація">
+
         <div class="burger-menu">
             <button class="menu-toggle button"
                     type="button"
@@ -36,6 +49,7 @@
                 Меню
             </button>
         </div>
+
         <ul class="main-menu" id="main-menu">
             <li>
                 <a class="menu-link" href="#specialties">Спеціальності</a>
@@ -53,6 +67,7 @@
                 <a class="menu-link" href="grid.html">Grid Layout</a>
             </li>
         </ul>
+
     </nav>
 
     <button class="search"
@@ -508,49 +523,75 @@
 
     <section id="news">
 
-        <h2>
-            Новини
-        </h2>
+        <h2>Новини</h2>
+
+        <div class="news-cards">
+
+            <article class="news-card">
+                <h3>Новини кафедри</h3>
+
+                <p>
+                    Актуальні новини та події кафедри
+                    інформаційно-комунікаційних технологій.
+                </p>
+
+                <video autoplay muted loop playsinline>
+                    <source src="media/news.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відео.
+                </video>
+            </article>
 
 
-        <article>
+            <article class="news-card">
+                <h3>Наука та інновації</h3>
 
-            <h3>
-                Новина кафедри №1
-            </h3>
-
-            <p>
-                Інформація про події, навчання,
-                студентські проєкти та життя кафедри.
-            </p>
-
-        </article>
+                <p>
+                    Студенти кафедри беруть участь у наукових
+                    дослідженнях та сучасних технологічних проєктах.
+                </p>
+            </article>
 
 
-        <article>
+            <article class="news-card">
+                <h3>Навчальні проєкти</h3>
 
-            <h3>
-                Новина кафедри №2
-            </h3>
-
-            <p>
-                Актуальні новини кафедри
-                інформаційно-комунікаційних технологій.
-            </p>
-
-        </article>
+                <p>
+                    Під час навчання студенти створюють власні
+                    програмні та інформаційні системи.
+                </p>
+            </article>
 
 
-        <!-- Відео -->
+            <article class="news-card">
+                <h3>IT-партнери</h3>
 
-        <h3>
-            Відео новини
-        </h3>
+                <p>
+                    Кафедра співпрацює з провідними
+                    українськими та міжнародними IT-компаніями.
+                </p>
+            </article>
 
-        <video autoplay muted loop playsinline>
-            <source src="media/news.mp4" type="video/mp4">
-            Ваш браузер не підтримує відео.
-        </video>
+
+            <article class="news-card">
+                <h3>Студентські ініціативи</h3>
+
+                <p>
+                    Студенти беруть участь у конференціях,
+                    конкурсах, хакатонах та інших заходах.
+                </p>
+            </article>
+
+
+            <article class="news-card">
+                <h3>Вступ до ХАІ</h3>
+
+                <p>
+                    Інформація для абітурієнтів про спеціальності,
+                    навчання та можливості кафедри.
+                </p>
+            </article>
+
+        </div>
 
     </section>
     <!-- ================= ФОРМА ДЛЯ АБІТУРІЄНТІВ ================= -->
@@ -733,6 +774,9 @@
 
 </footer>
 
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
 
 <script src="js/main.js"></script>
 
